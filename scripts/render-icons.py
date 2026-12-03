@@ -26,6 +26,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 COMPONENT = ROOT / "src" / "components" / "brand" / "TraiectaMark.tsx"
 TOKENS = ROOT / "src" / "app" / "tokens.ts"
